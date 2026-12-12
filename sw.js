@@ -1,4 +1,4 @@
-const SHELL='qs-shell-v6', BUNDLE='qs-bundle-v5', PAGES='qs-pages-v6';
+const SHELL='qs-shell-v7', BUNDLE='qs-bundle-v6', PAGES='qs-pages-v7';
 const ROOT=new URL('./',self.location.href).pathname;
 const R=function(p){return ROOT+p};
 const SHELL_FILES=[ROOT,R('index.html'),R('assets/style.css'),R('assets/app.js'),R('manifest.webmanifest'),R('assets/icon-192.png'),R('assets/icon-512.png'),R('offline.html'),R('reader.html'),R('search.html'),R('stories.html'),R('lessons.html'),R('posts.html'),R('videos.html')];
