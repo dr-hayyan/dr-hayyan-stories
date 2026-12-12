@@ -5,6 +5,9 @@
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" href="../assets/icon-192.png">
 <link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="preload" href="../assets/fonts/Cairo-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/IBM_Plex_Sans_Arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/Amiri-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 </head><body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a><header class="site-head"><div class="wrap head-in">
@@ -148,7 +151,7 @@
 <script src="../assets/app.js"></script></body></html><div class="modal" id="settings" role="dialog" aria-modal="true" aria-labelledby="setTitle">
 <div class="modal-bg" data-close-settings></div>
 <div class="modal-card">
-  <h2 id="setTitle">الإعدادات</h2>
+  <div class="modal-head"><h2 id="setTitle">الإعدادات</h2><button class="modal-x" data-close-settings aria-label="إغلاق الإعدادات">✕</button></div>
   <p class="sub">اضبط القراءة والوضع، ونزّل الموقع للاستخدام دون إنترنت.</p>
   <div class="set-row"><div class="lab">المظهر<small>فاتح أو مظلم</small></div>
     <div class="seg"><button data-theme-set="light">فاتح</button><button data-theme-set="dark">مظلم</button></div></div>

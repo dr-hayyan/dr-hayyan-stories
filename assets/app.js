@@ -7,7 +7,6 @@ var QS_BASE=(function(){var s=document.querySelector('script[src$="assets/app.js
   // theme
   var theme=get('qs-theme','light');
   try{var qp=new URLSearchParams(location.search).get('theme'); if(qp==='dark'||qp==='light'){theme=qp; set('qs-theme',qp)}}catch(e){}
-  if(!LS.getItem('qs-theme') && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) theme='dark';
   root.setAttribute('data-theme',theme);
   function applyTheme(t){
     theme=t; root.setAttribute('data-theme',t); set('qs-theme',t);
