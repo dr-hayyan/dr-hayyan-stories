@@ -212,8 +212,9 @@ input,select{font:inherit;color:inherit}
 @media (max-width:700px){
   body{font-size:16px}
   .head-in{flex-wrap:wrap;gap:8px}
-  .head-nav{position:static;order:3;width:100%;overflow-x:auto;justify-content:flex-start;gap:4px;padding:2px 0 6px;background:none;border:0;box-shadow:none;margin:0;white-space:nowrap;-webkit-overflow-scrolling:touch}
-  .head-nav a{padding:7px 11px;font-size:.86rem;display:inline-block}
+  .head-nav{position:static;order:3;width:100%;overflow:visible;flex-wrap:wrap;justify-content:center;gap:4px 3px;padding:2px 0 6px;background:none;border:0;box-shadow:none;margin:0;white-space:normal}
+  .head-nav a{padding:8px 10px;font-size:.84rem;display:inline-block;min-height:38px;line-height:1.35}
+  .head-in{max-width:100%;overflow:visible}
   .head-nav .txt{display:inline}
   .brand{margin-inline-end:auto}
   .brand-title{font-size:1.22rem}
@@ -249,18 +250,19 @@ input,select{font:inherit;color:inherit}
 /* ===== unified ayah / hadith design ===== */
 .ayah-block{
   position:relative;
-  margin:1.5em 0;
-  padding:20px 26px;
-  border:1px solid rgba(196,154,82,.55);
-  border-inline-start:5px solid var(--gold);
-  border-radius:16px;
+  margin:2.1em 0;
+  padding:26px 22px 22px;
+  border:2px solid rgba(196,154,82,.75);
+  border-inline-start:6px solid var(--gold);
+  border-radius:18px;
   background:
     radial-gradient(circle at 12% 0%, rgba(196,154,82,.16), transparent 55%),
     linear-gradient(180deg, rgba(196,154,82,.10), rgba(196,154,82,.03));
   box-shadow:0 6px 18px rgba(11,58,108,.06);
   font-family:var(--f-q);
-  font-size:calc(var(--reading-size) * 1.16);
-  line-height:2.15;
+  font-size:calc(var(--reading-size) * 1.42);
+  line-height:2.25;
+  letter-spacing:0;
   color:var(--navy);
   text-align:center;
 }
@@ -299,8 +301,25 @@ input,select{font:inherit;color:inherit}
 [data-theme="dark"] .hadith-inline{color:#CFE4FA;background:rgba(154,202,245,.12)}
 .reading p.quran{display:none}
 
-.ayah-block .ayah-ref{display:block;margin-top:8px;font-family:var(--f-b);font-size:.60em;color:var(--muted);font-weight:400;letter-spacing:0}
+.ayah-block .ayah-ref{display:block;margin-top:14px;font-family:var(--f-b);font-size:.46em;color:var(--muted);font-weight:400;letter-spacing:0}
 [data-theme="dark"] .ayah-block .ayah-ref{color:#C9B48A}
 
 .ayah-block .ayah-cap{display:block;text-align:start;margin:0 0 10px;font-family:var(--f-b);font-size:.62em;font-weight:600;color:var(--muted);letter-spacing:0}
 [data-theme="dark"] .ayah-block .ayah-cap{color:#C9B48A}
+
+html,body{max-width:100%;overflow-x:hidden}
+.wrap{padding-inline:14px}
+@media (max-width:400px){
+  .head-nav a{padding:8px 8px;font-size:.8rem}
+  .wrap{padding-inline:12px}
+}
+@media (max-width:340px){
+  .head-nav a{padding:7px 6px;font-size:.76rem}
+  .brand-title{font-size:1.05rem}
+  .brand-sub{font-size:.68rem}
+}
+
+@media (max-width:430px){
+  .ayah-block{padding:22px 16px 18px;margin:1.7em 0;font-size:calc(var(--reading-size) * 1.32)}
+  .ayah-block .ayah-ref{font-size:.48em;margin-top:12px}
+}
