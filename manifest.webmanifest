@@ -1,0 +1,33 @@
+{
+  "name": "قصص الهداية — قصص المسلمين الجدد",
+  "short_name": "قصص الهداية",
+  "description": "قصص المسلمين الجدد ودروس الدعوة من قنوات د. حيان اليافعي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF3DF",
+  "theme_color": "#0B3A6C",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./"
+}
